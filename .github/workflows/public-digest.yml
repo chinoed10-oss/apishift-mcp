@@ -1,0 +1,43 @@
+name: ApiShift Public Digest
+
+on:
+  schedule:
+    - cron: '0 14 * * 1' # Mondays 14:00 UTC (09:00 AM PET)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Update README.md from public ApiShift feed
+        env:
+          API_BASE_URL: https://apishift-api-mcp.soportegridtools.workers.dev
+          WEB_BASE_URL: https://apishift-web.pages.dev
+          APIFY_ACTOR_URL: https://console.apify.com/actors/PibCh04Y6An7v67mZ
+          TARGET_FILE: README.md
+          LOOKBACK_DAYS: '7'
+        run: node scripts/publish-public-digest.mjs
+
+      - name: Commit and push updated digest if changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "No changes to README.md; skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore(digest): update weekly verified API changes ($(date -u +%Y-%m-%d))"
+          git push origin HEAD:main
