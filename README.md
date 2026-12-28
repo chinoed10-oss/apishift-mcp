@@ -163,10 +163,11 @@ ApiShift uses **OAuth 2.1 with PKCE** (CIMD & Dynamic Client Registration suppor
 <!-- APISHIFT_DIGEST_START -->
 ## Latest Verified API & Pricing Changes
 
-> Automated weekly digest (last 7 days, severity `critical`/`high`) · Updated `2026-12-26` · [RSS 2.0 Feed](https://apishift-web.pages.dev/feed.xml)
+> Automated weekly digest (last 7 days, severity `critical`/`high`) · Updated `2026-12-28` · [RSS 2.0 Feed](https://apishift-web.pages.dev/feed.xml)
 
 | Date | Vendor | Category | Severity | Change Summary | Source |
 | --- | --- | --- | --- | --- | --- |
+| `2026-12-27` | GitHub | `changelog` | **CRITICAL** (breaking) | GitHub Copilot deprecated specific models across all experiences including Copilot Chat and completions on December 18, 2026. | [Official](https://blog.github.com/changelog/feed/) |
 | `2026-12-25` | Perplexity API | `changelog` | **CRITICAL** (breaking) | DeepSeek V4.1 Flash 1017 is deprecated and will sunset on January 15, 2027. | [Official](https://docs.perplexity.ai/docs/resources/changelog) |
 | `2026-12-25` | LiteLLM | `catalog_json` | **CRITICAL** (breaking) | Updated Anthropic model configuration parameters and thinking token switches in LiteLLM catalog. | [Official](https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json) |
 
