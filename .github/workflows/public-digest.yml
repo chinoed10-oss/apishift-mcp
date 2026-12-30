@@ -25,7 +25,7 @@ jobs:
         env:
           API_BASE_URL: https://apishift-api-mcp.soportegridtools.workers.dev
           WEB_BASE_URL: https://apishift-web.pages.dev
-          APIFY_ACTOR_URL: https://console.apify.com/actors/PibCh04Y6An7v67mZ
+          APIFY_ACTOR_URL: https://apify.com/soportegridtools/apishift-api-changes
           TARGET_FILE: README.md
           LOOKBACK_DAYS: '7'
         run: node scripts/publish-public-digest.mjs

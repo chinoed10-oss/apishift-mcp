@@ -14,7 +14,7 @@ const apiBaseUrl = (process.env.API_BASE_URL || 'https://apishift-api-mcp.soport
 const webBaseUrl = (process.env.WEB_BASE_URL || 'https://apishift-web.pages.dev')
   .trim()
   .replace(/\/+$/, '');
-const apifyActorUrl = (process.env.APIFY_ACTOR_URL || 'https://console.apify.com/actors/PibCh04Y6An7v67mZ').trim();
+const apifyActorUrl = (process.env.APIFY_ACTOR_URL || 'https://apify.com/soportegridtools/apishift-api-changes').trim();
 const targetFile = path.resolve(process.cwd(), process.env.TARGET_FILE || 'README.md');
 const lookbackDays = Math.max(1, Number.parseInt(process.env.LOOKBACK_DAYS || '7', 10) || 7);
 

@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.chinoed10-oss/apishift",
   "title": "ApiShift",
-  "description": "Track API pricing hikes, model deprecations, rate limits, and ToS shifts across 60+ vendors.",
+  "description": "Track API pricing hikes, model deprecations, rate limits & ToS shifts across 107 official sources.",
   "version": "1.0.0",
   "websiteUrl": "https://apishift-web.pages.dev",
   "repository": {
