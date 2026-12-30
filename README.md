@@ -12,6 +12,8 @@
   <a href="https://apify.com/soportegridtools/apishift-api-changes"><img src="https://img.shields.io/badge/Apify_Store-apishift--api--changes-ff4f00?style=flat-square" alt="Apify Actor apishift-api-changes" /></a>
 </p>
 
+[![ApiShift MCP connector](https://glama.ai/mcp/connectors/io.github.chinoed10-oss/apishift/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.chinoed10-oss/apishift)
+
 **Catch silent token price hikes, LLM retirement cutoffs, rate-limit drops, and SLA/ToS changes before they break production.**  
 ApiShift continuously monitors **107 official documentation & pricing endpoints across 33 AI, Cloud, and DevTools vendors** with zero WAF false positives — exposed via **5 strictly read-only MCP tools** over stateless **Streamable HTTP**.
 
